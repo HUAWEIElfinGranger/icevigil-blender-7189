@@ -1,0 +1,13 @@
+ffmpeg -v error -threads 4 -xerror -i SH01.mp4 -progress pipe:1 -f null -
+frame=72
+fps=0.00
+stream_0_0_q=-0.0
+bitrate=N/A
+total_size=N/A
+out_time_us=3000000
+out_time_ms=3000000
+out_time=00:00:03.000000
+dup_frames=0
+drop_frames=0
+speed= 170x
+progress=end

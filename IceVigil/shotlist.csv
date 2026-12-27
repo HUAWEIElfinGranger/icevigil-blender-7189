@@ -1,0 +1,5 @@
+shot,first,last,frames,camera,action,contact_frames,preview,sequence
+SH01,1,72,72,SH01 / Invocation,从法师抬杖拉到杖尖蓄能和龙首显现,1 36 72,08_preview/SH01.mp4,04_render/SH01/f_%04d.png
+SH02,73,144,72,SH02 / Halo,镜头绕向祭台另一侧，展现冰龙盘飞和尾部跟随,73 108 144,08_preview/SH02.mp4,04_render/SH02/f_%04d.png
+SH03,145,216,72,SH03 / Hunt,跟随冰龙侧脸及金角，升空后转向下潜,145 180 216,08_preview/SH03.mp4,04_render/SH03/f_%04d.png
+SH04,217,288,72,SH04 / Calving,显示龙首俯冲，跟进冰晶簇、冲击环和飞散碎片,217 252 288,08_preview/SH04.mp4,04_render/SH04/f_%04d.png
